@@ -1,6 +1,5 @@
 <?php
 require __DIR__ . '/helper.php';
-
 check((new ReflectionClass(User::class))->isAbstract(), 'User est abstraite');
 check($client instanceof User && $technician instanceof User, 'héritage');
 check($client->getName() === 'Alice Martin' && $client->getEmail() === 'alice@example.com', 'infos client');

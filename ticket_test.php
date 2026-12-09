@@ -1,6 +1,5 @@
 <?php
 require __DIR__ . '/helper.php';
-
 check($ticket->getCreator() === $client, 'créateur');
 check($ticket->getAssignedTechnician() === null, 'sans affectation');
 $ticket->assignTo($technician);

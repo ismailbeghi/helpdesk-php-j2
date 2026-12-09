@@ -1,6 +1,5 @@
 <?php
 declare(strict_types=1);
-
 class Ticket implements NotifiableInterface
 {
     private ?Technician $technician = null;

@@ -1,6 +1,5 @@
 <?php
 declare(strict_types=1);
-
 class Comment implements NotifiableInterface
 {
     public function __construct(
